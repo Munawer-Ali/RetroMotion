@@ -1,5 +1,3 @@
-<img width="400" height="836" alt="Screen Recording 2026-07-22 at 5 28 08 PM" src="https://github.com/user-attachments/assets/a58374fb-2543-48bb-904b-fb7224d94a64" />
-
 > 📱 Read the story behind this build on [LinkedIn](https://www.linkedin.com/posts/munawer--ali_flutter-dart-mobiledev-ugcPost-7485671041801969664-cADR)
 
 # RetroMotion
