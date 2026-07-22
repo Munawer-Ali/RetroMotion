@@ -2,7 +2,7 @@
 
 # RetroMotion
 
-<img width="400" height="836" alt="Screen Recording 2026-07-22 at 5 28 08 PM" src="https://github.com/user-attachments/assets/3c3b7190-1a23-463a-985f-564d7ab39ecf" />
+https://github.com/user-attachments/assets/b9685926-ffca-410a-b1ee-179f2d6930d9
 
 A Motorola RAZR V3 recreated in Flutter — drawn entirely with the Canvas API
 (no image assets for the phone itself). Tap the closed phone to flip it open
